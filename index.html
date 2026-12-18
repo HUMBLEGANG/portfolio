@@ -5,14 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Isack Daniel (@humble_boy_og) | Software Engineer</title>
   <style>
-    :root {
-      --bg: #060913; --surface: #0f172a; --text: #f8fafc;
-      --muted: #94a3b8; --accent: #38bdf8; --border: rgba(56,189,248,0.25);
-    }
-    body.light {
-      --bg: #f1f5f9; --surface: #ffffff; --text: #0f172a;
-      --muted: #475569; --accent: #0284c7; --border: rgba(2,132,199,0.2);
-    }
+    :root { --bg: #060913; --surface: #0f172a; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --border: rgba(56,189,248,0.25); }
+    body.light { --bg: #f1f5f9; --surface: #ffffff; --text: #0f172a; --muted: #475569; --accent: #0284c7; --border: rgba(2,132,199,0.2); }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
     nav { max-width: 900px; margin: 0 auto; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
@@ -52,19 +46,19 @@
       <p class="tagline">"Jesus Is King 👑 — Building scalable cloud & automated business systems."</p>
 
       <div class="socials">
-        <a href="https://instagram.com" target="_blank" class="btn ig">📸 Instagram</a>
-        <a href="https://wa.me" target="_blank" class="btn wa">💬 WhatsApp</a>
-        <a href="https://tiktok.com" target="_blank" class="btn tt">🎵 TikTok</a>
-        <a href="https://x.com" target="_blank" class="btn tw">𝕏 X (Twitter)</a>
-        <a href="https://facebook.com" target="_blank" class="btn fb">📘 Facebook</a>
-        <a href="https://github.com" target="_blank" class="btn gh">💻 GitHub</a>
+        <a href="#" id="ig-link" target="_blank" class="btn ig">📸 Instagram</a>
+        <a href="#" id="wa-link" target="_blank" class="btn wa">💬 WhatsApp</a>
+        <a href="#" id="tt-link" target="_blank" class="btn tt">🎵 TikTok</a>
+        <a href="#" id="tw-link" target="_blank" class="btn tw">𝕏 X (Twitter)</a>
+        <a href="#" id="fb-link" target="_blank" class="btn fb">📘 Facebook</a>
+        <a href="#" id="gh-link" target="_blank" class="btn gh">💻 GitHub</a>
         <a href="mailto:humbleboytz24@gmail.com" class="btn em">📧 Email</a>
       </div>
     </div>
     <div class="card">
       <h2>👨‍💻 About & Education</h2>
       <p style="font-size:14px; color:var(--muted); margin-bottom:12px;">
-        Computer Science student building automated web platforms and cloud systems.
+        Computer Science undergraduate building automated web platforms and cloud systems.
       </p>
       <p style="font-size:14px;"><strong>BSc. Computer Science</strong> — TEKU (2026 – 2029)</p>
       <p style="font-size:13px; color:var(--muted);"><strong>Diploma in IT</strong> — UoI (Completed 2026)</p>
@@ -96,6 +90,14 @@
   </div>
 
   <script>
+    const h = "https://";
+    document.getElementById("ig-link").href = h + "www.instagram.com/humble_boy_og?cnvx=Z29tNXA2Z2wxOHNq";
+    document.getElementById("wa-link").href = h + "wa.me/255718049799";
+    document.getElementById("tt-link").href = h + "www.tiktok.com/@humbleboyog?_r=1&_t=ZS-9CL3lCxXP5I";
+    document.getElementById("tw-link").href = h + "x.com/humble_boy_og";
+    document.getElementById("fb-link").href = h + "www.facebook.com/share/1ATQZmaVeV/";
+    document.getElementById("gh-link").href = h + "https://github.com";
+
     function switchMode() {
       document.body.classList.toggle('light');
       const btn = document.getElementById('modeBtn');
